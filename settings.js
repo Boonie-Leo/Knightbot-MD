@@ -3,7 +3,7 @@ const settings = {
   author: '‎',
   botName: "Codey Bot",
   botOwner: 'Codey Leo', // Your name
-  ownerNumber: '254755784300', //Set your number here without + symbol, just add country code & number without any space
+  ownerNumber: '254726692541', //Set your number here without + symbol, just add country code & number without any space
   giphyApiKey: 'qnl7ssQChTdPjsKta2Ax2LMaGXz303tq',
   commandMode: "public",
   maxStoreMessages: 20, 
